@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="653" height="605" viewBox="0 0 653 605" role="img" aria-labelledby="title description">
+  <title id="title">Custom slash commands for Claude Code workflow from commands/*.md in Git to identical checklist,</title>
+  <desc id="description">commands/*.md in Git → claude/commands/ (install.py --target repo). claude/commands/ → Claude Code (/review). Claude Code → shell context injection (!`git diff --cached`). shell context injection → Claude Code. Claude Code → identical checklist, every run, every teammate.</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-check" class="glyph"><circle cx="24" cy="24" r="20"/><path d="m14 24 7 7 14-15"/></g>
+    <g id="i-chip" class="glyph"><rect x="9" y="9" width="30" height="30" rx="5"/><path d="M17 17h14v14H17ZM17 3v6m14-6v6m-14 30v6m14-6v6M3 17h6m-6 14h6m30-14h6m-6 14h6"/></g>
+    <g id="i-code" class="glyph"><path d="M14 12 3 24l11 12m20-24 11 12-11 12M29 6 19 42"/></g>
+    <g id="i-file" class="glyph"><path d="M4 10h16l5 6h19v25H4ZM4 22h40M12 31h13"/></g>
+    <g id="i-list" class="glyph"><path d="m4 10 4 4 7-8m5 4h24M4 24l4 4 7-8m5 4h24M4 38l4 4 7-8m5 4h24"/></g>
+  </defs>
+  <rect x="1" y="1" width="651" height="603" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <g class="gray"><path d="M321,68.37 C321,94.15 321,130.14 321,158.85" class="edge-bg"/><path d="M321,68.37 C321,94.15 321,130.14 321,158.85" class="edge"/><polygon class="arrow" points="324.6,158.46 321,168.76 317.39,158.46"/></g>
+    <g class="gray"><path d="M321,241.28 C321,261.6 321,287.91 321,310.4" class="edge-bg"/><path d="M321,241.28 C321,261.6 321,287.91 321,310.4" class="edge"/><polygon class="arrow" points="324.6,310.3 321,320.6 317.39,310.3"/></g>
+    <g class="gray"><path d="M227.53,376.8 C186.23,386.31 144.23,399.6 132,415.99 121.29,430.33 119.55,449.44 121.22,466.97" class="edge-bg"/><path d="M227.53,376.8 C186.23,386.31 144.23,399.6 132,415.99 121.29,430.33 119.55,449.44 121.22,466.97" class="edge"/><polygon class="arrow" points="124.76,466.27 122.67,476.98 117.62,467.31"/></g>
+    <g class="gray"><path d="M266.25,483.01 C280.09,475.37 292.79,465.85 303,453.99 314.06,441.13 319.16,423.57 321.3,407.12" class="edge-bg"/><path d="M266.25,483.01 C280.09,475.37 292.79,465.85 303,453.99 314.06,441.13 319.16,423.57 321.3,407.12" class="edge"/><polygon class="arrow" points="317.69,406.96 322.15,397 324.88,407.57"/></g>
+    <g class="gray"><path d="M348.34,393.4 C365.65,414.56 388.31,442.26 407.55,465.77" class="edge-bg"/><path d="M348.34,393.4 C365.65,414.56 388.31,442.26 407.55,465.77" class="edge"/><polygon class="arrow" points="410.17,463.28 413.9,473.54 404.59,467.85"/></g>
+    <g class="ink"><rect class="node" x="184.5" y="-0.01" width="273" height="68" rx="14"/><circle class="well" cx="215.5" cy="33.99" r="20"/><use xlink:href="#i-file" transform="translate(202.3,20.79) scale(.55)"/><text x="342" y="39.99" class="main">commands/*.md in Git</text></g>
+    <g class="blue"><rect class="node" x="196.5" y="172.99" width="249" height="68" rx="14"/><circle class="well" cx="227.5" cy="206.99" r="20"/><use xlink:href="#i-code" transform="translate(214.3,193.79) scale(.55)"/><text x="342" y="212.99" class="main">.claude/commands/</text></g>
+    <g class="violet"><rect class="node" x="228" y="324.99" width="186" height="68" rx="14"/><circle class="well" cx="259" cy="358.99" r="20"/><use xlink:href="#i-chip" transform="translate(245.8,345.79) scale(.55)"/><text x="342" y="364.99" class="main">Claude Code</text></g>
+    <g class="blue"><rect class="node" x="0" y="480.99" width="266" height="68" rx="14"/><circle class="well" cx="31" cy="514.99" r="20"/><use xlink:href="#i-list" transform="translate(17.8,501.79) scale(.55)"/><text x="154" y="520.99" class="main">shell context injection</text></g>
+    <g class="ink"><rect class="node" x="293" y="476.99" width="308" height="76" rx="14"/><circle class="well" cx="324" cy="514.99" r="20"/><use xlink:href="#i-check" transform="translate(310.8,501.79) scale(.55)"/><text x="468" y="509.49" class="main">identical checklist,</text><text x="468" y="532.49" class="sub">every run, every teammate</text></g>
+    <g class="gray"><rect class="pill" x="325" y="94.99" width="156" height="51" rx="10"/><text x="403" y="115.59" class="badge">install.py --target</text><text x="403" y="136.59" class="badge">repo</text></g>
+    <g class="gray"><rect class="pill" x="325" y="267.99" width="80" height="30" rx="10"/><text x="365" y="288.59" class="badge">/review</text></g>
+    <g class="gray"><rect class="pill" x="136" y="419.99" width="161" height="30" rx="10"/><text x="216.5" y="440.59" class="badge">!`git diff --cached`</text></g>
+  </g>
+</svg>

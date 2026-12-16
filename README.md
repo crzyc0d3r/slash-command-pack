@@ -1,4 +1,4 @@
-# slash-command-pack
+# Custom slash commands for Claude Code
 
 A starter pack of custom slash commands for
 [Claude Code](https://docs.claude.com/en/docs/claude-code/slash-commands),
@@ -46,14 +46,7 @@ and `$ARGUMENTS`.
 
 ## Flow
 
-```mermaid
-flowchart LR
-    P[commands/*.md in Git] -->|install.py --target repo| C[.claude/commands/]
-    C -->|/review| CC[Claude Code]
-    CC -->|"!`git diff --cached`"| SH[shell context injection]
-    SH --> CC
-    CC --> OUT[identical checklist,<br/>every run, every teammate]
-```
+![Custom slash commands for Claude Code workflow from commands/*.md in Git to identical checklist,](docs/architecture.svg)
 
 ## Run it
 
